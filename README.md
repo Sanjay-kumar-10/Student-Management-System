@@ -18,17 +18,19 @@ The project uses Object-Oriented Programming (OOP) and JSON file handling to sto
 - Store student records in a JSON file.
 - Automatically load previously saved records when the application starts.
 - Maintain data even after restarting the application.
+- Exception Handling and Input Validation.
 
 ### Technologies Used
 - Python
 - Object-Oriented Programming (OOP)
 - JSON
 - File Handling
+- Exception Handling
 
 ## Project Structure
 
 ```text
-StudentManagementSystem/
+Student Management System/
 │
 ├── main.py
 │
@@ -46,6 +48,10 @@ StudentManagementSystem/
 │
 ├── data/
 │   └── students.json
+│
+├── exceptions/
+│   ├── __init__.py
+│   └── student_exceptions.py
 │
 └── README.md
 ```
@@ -71,10 +77,10 @@ This project is being developed to strengthen practical knowledge of:
 - CRUD operations
 - File handling
 - JSON serialization and deserialization
+- Exception handling and input validation.
 
 ## Future Improvements
 
-- Exception handling and input validation.
 - MySQL database integration.
 - Student academic performance management.
 - Data analysis using Pandas and NumPy.
