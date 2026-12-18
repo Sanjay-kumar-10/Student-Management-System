@@ -18,7 +18,7 @@ The project uses Object-Oriented Programming (OOP) and JSON file handling to sto
 - Store student records in a JSON file.
 - Automatically load previously saved records when the application starts.
 - Maintain data even after restarting the application.
-- Exception Handling and Input Validation.
+- Exception handling and input validation.
 
 ### Technologies Used
 - Python
