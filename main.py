@@ -1,4 +1,4 @@
-from operations.student_operations import add_student,search_student,view_student,update_student,delete_student,get_valid_age,get_valid_student_id
+from operations.student_operations import add_student,search_student,view_student,update_student,delete_student,get_valid_student_id
 
 while True:
     print("=====Student Management System======")
@@ -18,7 +18,7 @@ while True:
         view_student()
     elif choice==3:
         student_id=get_valid_student_id()
-        i,student=search_student(student_id)
+        student=search_student(student_id)
         if student is not None:
             print("student found.")
         else:
