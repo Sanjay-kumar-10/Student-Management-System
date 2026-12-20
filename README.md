@@ -158,7 +158,7 @@ DB_NAME=your_database_name
 ### 1. Clone the Repository
 
 ```bash
-git clone
+git clone https://github.com/Sanjay-kumar-10/Student-Management-System
 ```
 
 ### 2. Navigate to the Project Directory
@@ -247,4 +247,4 @@ Further development will focus on student performance analytics and web-based ap
 
 ---
 
-**Developed as a learning and portfolio project using Python and MySQL.**
+**Developed as a learning project using Python and MySQL.**
